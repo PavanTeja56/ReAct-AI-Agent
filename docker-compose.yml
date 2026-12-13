@@ -1,0 +1,18 @@
+
+services:
+  react-ai-agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: react-ai-agent:latest
+
+    container_name: react-ai-agent
+
+    env_file:
+      - .env
+
+    stdin_open: true
+    tty: true
+
+    restart: "no"
