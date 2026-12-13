@@ -145,6 +145,40 @@ Enter your task: Get the weather in Hyderabad.
 
 The agent generates an execution plan, selects the appropriate tool, executes it, and returns the result.
 
+
+## Docker Deployment
+
+### Build Docker Image
+
+```bash
+docker build -t react-ai-agent .
+```
+
+### Run Docker Container
+
+```bash
+docker run -it --rm --env-file .env react-ai-agent
+```
+
+### Environment Variables
+
+The application requires:
+
+- GEMINI_API_KEY
+- SERPAPI_API_KEY
+- OPENWEATHER_API_KEY
+
+The `.env` file is passed at runtime and excluded from the Docker image.
+
+### Container Configuration
+
+- Base image: Python 3.11 Slim
+- Working directory: /app
+- Runtime: Python CLI
+- Execution: `python -m agent.agent`
+- User: Non-root application user
+
+
 ## 8. Example Multi-Tool Task
 
 **User request:**
