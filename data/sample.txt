@@ -1,0 +1,10 @@
+This is my ReAct AI Agent project.
+
+It contains five tools:
+1. Weather
+2. Web Search
+3. Python Execution
+4. File Reader
+5. Calculator
+
+The LLM provider is Gemini.
